@@ -1,8 +1,8 @@
 name: Daily question
 on:
   schedule:
-    - cron: "10 8 * * *"   # about 12:10 AM Pacific (winter)
-    - cron: "10 9 * * *"   # backup run an hour later
+    - cron: "23 * * * *"
+    - cron: "53 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
